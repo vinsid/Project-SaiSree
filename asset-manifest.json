@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/Project-SaiSree/static/css/main.9c8a7cdb.css",
+    "main.js": "/Project-SaiSree/static/js/main.c765daa9.js",
+    "index.html": "/Project-SaiSree/index.html",
+    "main.9c8a7cdb.css.map": "/Project-SaiSree/static/css/main.9c8a7cdb.css.map",
+    "main.c765daa9.js.map": "/Project-SaiSree/static/js/main.c765daa9.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.9c8a7cdb.css",
+    "static/js/main.c765daa9.js"
+  ]
+}
